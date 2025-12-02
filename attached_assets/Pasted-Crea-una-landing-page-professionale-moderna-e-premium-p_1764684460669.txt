@@ -1,0 +1,91 @@
+Crea una landing page professionale, moderna e premium per la nuova Business Unit NEXT del gruppo Prometheus SRL.
+
+La landing deve essere separata dal sito principale, senza menu, senza header e senza footer. Deve attirare progettisti meccanici, programmatori, ingegneri meccatronici e giovani talenti tecnici che vogliono crescere in un team dinamico.
+
+Lascia spazio per inserire video e immagini reali del laboratorio e dei prototipi.
+
+Usa uno stile minimal, pulito, tech, medicale, con grande attenzione alla tipografia e alla chiarezza visiva.
+
+STRUTTURA OBBLIGATORIA DELLA LANDING PAGE + COPY
+
+HERO con video
+Titolo: Diamo forma all’ingegneria che verrà.
+
+Sottotitolo: NEXT è la nuova business unit di Prometheus dedicata all’automazione per dispositivi medici. Un team giovane che progetta, costruisce e testa soluzioni meccatroniche di nuova generazione.
+
+Testo breve: Qui l’ingegneria non è teoria: è un banco di lavoro, un prototipo, un meccanismo che prende vita. Cerchiamo persone con visione, talento e voglia di crescere.
+
+CTA 1: Scopri NEXT CTA 2: Lavora con noi
+
+Inserisci in questa sezione un VIDEO come hero asset o background.
+
+Mini Intro su Prometheus
+Prometheus sviluppa tecnologie innovative per la medicina rigenerativa, dalla produzione di PRP all’ozonoterapia. NEXT nasce per portare la stessa qualità ingegneristica anche nell’automazione medicale.
+
+Sezione “Cosa fa NEXT” + immagine tecnica
+Titolo: Automazione per dispositivi medici.
+
+Testo: Progettiamo sistemi automatizzati per l’assemblaggio, la movimentazione e il controllo di dispositivi medicali. Integriamo meccanica, elettronica, firmware e software in un’unica piattaforma tecnologica. Ogni soluzione nasce da un’esigenza reale e viene sviluppata internamente, dalla progettazione al test.
+
+Inserisci un’immagine tecnica o di laboratorio.
+
+Sezione Valori (3 blocchi) Crescita reale
+In NEXT lavori su progetti concreti: macchine, moduli, componenti e prototipi. Ogni giorno impari e contribuisci.
+
+Impatto diretto
+
+Ogni idea può diventare un sistema reale. Qui puoi lasciare un segno nell’azienda e nel settore medicale.
+
+Team giovane
+
+NEXT è guidata da ingegneri under 35 con voglia di innovare e cambiare le cose. Un ambiente dinamico, tecnico e collaborativo.
+
+Sezione “Il nostro laboratorio” + video
+Titolo: Un laboratorio che costruisce, non solo progetta.
+
+Testo: Qui non ci fermiamo ai file CAD: diamo vita ai progetti. Abbiamo strumenti, componenti, stampanti, banchi di test e spazi dedicati alla prototipazione rapida. Un ambiente ideale per chi vuole vedere la propria ingegneria diventare realtà.
+
+Inserisci un VIDEO del laboratorio, della produzione o dei prototipi.
+
+Sezione Recruiting
+Titolo: Cerchiamo progettisti con voglia di crescere.
+
+Testo: Stiamo ampliando il nostro team. Cerchiamo professionisti e giovani talenti con passione per l’automazione e la meccatronica:
+
+Progettisti meccanici
+
+Ingegneri meccatronici
+
+Sviluppatori software / firmware
+
+Tecnici con visione e attitudine pratica
+
+Se vuoi contribuire alla crescita di una nuova business unit e lavorare su progetti che cambiano davvero le cose, NEXT è il posto giusto.
+
+CTA: Invia la tua candidatura
+
+Sezione Prometheus
+Titolo: Un gruppo che crea tecnologia.
+
+Testo: NEXT nasce all’interno di Prometheus, azienda italiana che sviluppa dispositivi per la medicina rigenerativa. La nostra esperienza in PRP, ozonoterapia e dispositivi medici ci permette di progettare soluzioni automatiche affidabili, sicure e conformi agli standard del settore biomedicale.
+
+CTA: Scopri tutte le business unit
+
+CTA Finale
+Titolo: Costruiamo tecnologia. Insieme.
+
+Bottoni: – Scopri NEXT – Lavora con noi – Visita le altre business unit
+
+REQUISITI DI STILE
+
+Layout pulito, tipografia elegante, spaziatura ampia
+
+Palette in linea con Prometheus (bianco, nero, oro/ambra tecnico)
+
+Icone moderne, stile ingegneristico
+
+Blocchi visivi chiari
+
+Struttura mobile-first responsive
+
+Nessun menu, nessun footer (pagina standalone)
